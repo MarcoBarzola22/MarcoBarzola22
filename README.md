@@ -1,8 +1,7 @@
 <div align="center">
-  <!-- Cuando subas el logo de GEPI a tu repo de perfil, reemplazá la URL de abajo por ./logo-gepi.svg -->
-  <img src="https://raw.githubusercontent.com/MarcoBarzola/MarcoBarzola/main/logo-gepi.svg" alt="GEPI Software" width="140" />
+  <img src="./logo-gepi.svg" alt="GEPI Software" width="140" />
   <h1>Hola 👋, soy Marco Nicolás Barzola</h1>
-  <p><strong>Fundador & Arquitecto de Sistemas en GEPI Software</strong> · Villa Mercedes, San Luis, Argentina</p>
+  <p><strong>Fundador & Desarrollador Full-Stack en GEPI Software</strong> · Villa Mercedes, San Luis, Argentina</p>
 </div>
 
 ---
@@ -13,13 +12,16 @@
   <img align="right" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" width="290px" alt="Coding">
 </picture>
 
-Soy **Fundador de GEPI Software** y desarrollador Full-Stack con formación en **Ingeniería en Sistemas de Información (UNViMe)**[cite: 6, 8]. Diseño y construyo infraestructura de software B2B de alto rendimiento para PyMEs e industrias: plataformas web escalables, APIs de baja latencia, aplicaciones de escritorio nativas y automatización de procesos operativos[cite: 3, 6].
+Soy **Fundador de GEPI Software**, desarrollador Full-Stack y estudiante de **4to año de Ingeniería en Sistemas de Información (UNViMe)**. Diseño y construyo infraestructura de software B2B de alto rendimiento para PyMEs e industrias: plataformas web escalables, APIs de baja latencia, aplicaciones de escritorio nativas y automatización de procesos operativos.
 
-- 💻 **Desarrollo Web & SaaS:** Aplicaciones modernas tipadas de extremo a extremo con **React (React 19, React Query), TypeScript, Node.js, Express y Tailwind CSS**[cite: 3, 13].
-- 🗄️ **Arquitectura de Datos & APIs:** Bases de datos relacionales en **PostgreSQL, MySQL y SQLite** con **Prisma ORM**, y microservicios asíncronos en **Python / FastAPI**[cite: 3, 13].
+- 💻 **Desarrollo Web & SaaS:** Aplicaciones modernas tipadas de extremo a extremo con **React (React 19, React Query), TypeScript, Node.js, Express y Tailwind CSS**.
+- 🗄️ **Arquitectura de Datos & APIs:** Bases de datos relacionales en **PostgreSQL, MySQL y SQLite** con **Prisma ORM**, y microservicios asíncronos en **Python / FastAPI**.
 - ⚡ **Sistemas Nativos & Offline-First:** Aplicaciones de escritorio ultralivianas en **Rust / Tauri** y **Electron** para operación sin interrupciones.
 - 🤖 **Automatización & Flujos IA:** Orquestación de procesos empresariales en **n8n (self-hosted)**, despliegues en **Docker** y desarrollo asistido con **Cursor y Claude Code**.
-- 📫 **Contacto:** [marcobarzoladev@gmail.com](mailto:marcobarzoladev@gmail.com) · [LinkedIn](https://www.linkedin.com/in/marco-nicolás-barzola-789a8a341) · [Portfolio *(The Barzola Times)*](#)[cite: 5]
+- 📫 **Contacto y Redes:**
+  - 🌐 **Portafolio:** [mi-portafolio-omega-ashy.vercel.app](https://mi-portafolio-omega-ashy.vercel.app/)
+  - 💼 **LinkedIn:** [Marco Nicolás Barzola](https://www.linkedin.com/in/marco-nicolás-barzola-789a8a341)
+  - 📧 **Email:** [marcobarzoladev@gmail.com](mailto:marcobarzoladev@gmail.com)
 
 <br clear="right"/>
 
