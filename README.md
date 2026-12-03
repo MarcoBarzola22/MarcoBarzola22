@@ -12,7 +12,7 @@
   <img align="right" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" width="290px" alt="Coding">
 </picture>
 
-Soy **Fundador de GEPI Software**, desarrollador Full-Stack y estudiante de **4to año de Ingeniería en Sistemas de Información (UNViMe)**. Diseño y construyo infraestructura de software B2B de alto rendimiento para PyMEs e industrias: plataformas web escalables, APIs de baja latencia, aplicaciones de escritorio nativas y automatización de procesos operativos.
+Soy **Co-fundador de GEPI Software**, desarrollador Full-Stack y estudiante de **4to año de Ingeniería en Sistemas de Información (UNViMe)**. Diseño y construyo infraestructura de software B2B de alto rendimiento para PyMEs e industrias: plataformas web escalables, APIs de baja latencia, aplicaciones de escritorio nativas y automatización de procesos operativos.
 
 - 💻 **Desarrollo Web & SaaS:** Aplicaciones modernas tipadas de extremo a extremo con **React (React 19, React Query), TypeScript, Node.js, Express y Tailwind CSS**.
 - 🗄️ **Arquitectura de Datos & APIs:** Bases de datos relacionales en **PostgreSQL, MySQL y SQLite** con **Prisma ORM**, y microservicios asíncronos en **Python / FastAPI**.
