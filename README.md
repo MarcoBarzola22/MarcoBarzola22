@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./logo-gepi.svg" alt="GEPI Software" width="140" />
+  <img src="./logo-gepi.svg" alt="GEPI Software" width="280" />
   <h1>Hola 👋, soy Marco Nicolás Barzola</h1>
   <p><strong>Fundador & Desarrollador Full-Stack en GEPI Software</strong> · Villa Mercedes, San Luis, Argentina</p>
 </div>
